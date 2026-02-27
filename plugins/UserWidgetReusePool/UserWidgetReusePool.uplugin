@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "UserWidgetReusePool",
+	"Description": "",
+	"Category": "Other",
+	"CreatedBy": "QH",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UserWidgetReusePool",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
